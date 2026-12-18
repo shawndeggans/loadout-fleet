@@ -24,6 +24,6 @@ cargo clippy --workspace --all-targets --locked -- -D warnings
 cargo test --workspace --locked
 ```
 
-New crates inherit the shared settings with `edition.workspace = true` and `[lints] workspace = true`. Commit `Cargo.lock`.
+New crates inherit the shared settings with `edition.workspace = true`, `license.workspace = true` and `[lints] workspace = true`. Commit `Cargo.lock`.
 
 Pin GitHub Actions to a full commit SHA.
